@@ -18,6 +18,7 @@ Repository ini berisi hasil pengerjaan Ujian Akhir Semester (UAS) Mandiri mata k
 * `UAS Mandiri.docx` — Laporan lengkap dokumentasi pengerjaan, penjelasan struktur DDL, hasil tangkapan layar Oracle Data Modeler & Oracle APEX, serta pembahasan soal.
 * `schema_employees_clean.sql` — Skrip DDL dan DML yang telah dipilah khusus untuk skema `employees/departments` (8 tabel utama, 1 view, dan 3 sequence).
 * `query_jawaban_uas.sql` — Kumpulan kueri SQL untuk menyelesaikan kelima soal *SQL Review Challenge Problems*.
+* `Employee via Oracle Data Modeler.png` — Representasi tabel berdasarkan "schema_employees_clean.sql" menggunakan *Oracle Data Modeler*.
 
 ## Ringkasan Pengerjaan
 
