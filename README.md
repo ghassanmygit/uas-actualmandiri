@@ -11,6 +11,7 @@ Repository ini berisi hasil pengerjaan Ujian Akhir Semester (UAS) Mandiri mata k
 * **Institusi:** Universitas Islam Negeri Syarif Hidayatullah Jakarta
 * **Tahun:** 2026
 * **Dosen Pengampu:** Rizal Broer Bahaweres, S.Si, M.Kom
+* **Mata Kuliah:** Sistem Basis Data
 
 ## Struktur File Repository
 
